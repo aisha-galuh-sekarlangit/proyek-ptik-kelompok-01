@@ -33,7 +33,7 @@ Daftar lengkap anggota, username GitHub, dan peran dapat dilihat pada [anggota/d
 
 Edit -> add -> commit -> push -> Pull Request -> review -> merge ke `main`.
 
-Panduan lengkap tersedia pada [dokumentasi/panduan.md](dokumentasi/panduan.md).
+Panduan lengkap tersedia pada [Dokumentasi/panduan.md](Dokumentasi/panduan.md).
 
 ## Mata Kuliah
 
