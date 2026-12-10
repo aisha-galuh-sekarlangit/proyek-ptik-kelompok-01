@@ -33,7 +33,7 @@ Daftar lengkap anggota, username GitHub, dan peran dapat dilihat pada [anggota/d
 
 Edit -> add -> commit -> push -> Pull Request -> review -> merge ke `main`.
 
-Panduan lengkap tersedia pada [Dokumentasi/panduan.md](Dokumentasi/panduan.md).
+[Panduan Kerja Tim](https://github.com/aisha-galuh-sekarlangit/proyek-ptik-kelompok-01/blob/main/Dokumentasi/Panduan.md)
 
 ## Mata Kuliah
 
