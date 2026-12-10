@@ -2,7 +2,10 @@
 
 Praktikum Git Branching dan Kolaborasi Tim.
 
+konflik-b
+Deskripsi proyek: Sistem dokumentasi praktikum PTIK.
 Deskripsi proyek: Repositori dokumentasi praktikum Git Branching dan Kolaborasi Tim.
+main
 
 ## Tujuan Proyek
 
